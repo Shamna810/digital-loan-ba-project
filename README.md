@@ -1,4 +1,3 @@
-# digital-loan-ba-project
 # Digital Personal Loan System: Business Analysis Project
 
 A personal practice project for a fictional lender. Figures are assumed,
